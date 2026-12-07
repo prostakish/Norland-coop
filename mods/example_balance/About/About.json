@@ -1,0 +1,7 @@
+{
+  "name": "Example Balance",
+  "author": "you",
+  "version": "1.0.0",
+  "gameVersion": "0.6157",
+  "description": "Example mod. Changes the production cost of ale from 2 to 3."
+}

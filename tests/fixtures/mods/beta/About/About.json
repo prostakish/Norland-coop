@@ -1,0 +1,7 @@
+{
+  "name": "Beta",
+  "author": "test",
+  "version": "1.0.0",
+  "dependencies": ["alpha"],
+  "loadAfter": ["alpha"]
+}

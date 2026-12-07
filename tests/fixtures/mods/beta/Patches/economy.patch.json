@@ -1,0 +1,8 @@
+{
+  "file": "gameplay_variables.json",
+  "ops": [
+    { "op": "replace", "path": "/production_cost/ale", "value": 5 },
+    { "op": "add", "path": "/production_cost/cider", "value": 2.5 },
+    { "op": "test", "path": "/actor/panic_run", "value": 1.4 }
+  ]
+}

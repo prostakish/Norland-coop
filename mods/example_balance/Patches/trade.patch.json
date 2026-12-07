@@ -1,0 +1,6 @@
+{
+  "file": "gameplay_variables.json",
+  "ops": [
+    { "op": "replace", "path": "/global_map/trade_paper_cost/normal", "value": 2 }
+  ]
+}
